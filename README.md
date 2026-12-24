@@ -152,8 +152,8 @@ The apps and most write-ups are in French.
   what kind? I scraped ~490 places off Google Maps and dug in: cleaning with
   Python and DuckDB, a few statistical tests, geospatial clustering on maps,
   and a scoring model replayed 2,000 times to see what holds up. Bakeries and
-  bars look promising, burgers and fast food are crowded, and no neighborhood
-  clearly beats the others.
+  bars look promising (with a catch: my data probably undercounts them), burgers
+  and fast food are crowded, and no neighborhood clearly beats the others.
   [See the map](https://blakro.github.io/Niamey_restaurants_analysis/).
 - 📡 **[MTN Churn Analysis](https://github.com/blakro/mtn_churn_analysis)** —
   Why do MTN Nigeria customers leave? I looked at 974 records (496 customers)
